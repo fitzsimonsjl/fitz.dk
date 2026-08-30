@@ -18,6 +18,7 @@ Inspired by [Derek Sivers](sive.rs), here's what I'm doing [now](https://nownown
 
 ## Projects
 - (Mostly) set up a mainframe at home. Pretty much my hobby for the foreseeable future and something for me to tinker with. Doing more sysprog oriented things have been a great help in learning more.
+- Developing an "emulator" of sorts related to mainframe things - more on that later once it's a bit more off the ground
 - Tinkering with Local LLMs 
 
 ## Currently
