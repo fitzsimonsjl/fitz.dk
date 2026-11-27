@@ -13,7 +13,7 @@ Inspired by [Derek Sivers](sive.rs), here's what I'm doing [now](https://nownown
 
 ## Personal
 
-- Trying to get a more concrete schedule decided in terms of writing for the blog (aiming for a post every 2ish weeks), and still failing miserably at it
+- ~~Trying to get a more concrete schedule decided in terms of writing for the blog (aiming for a post every 2ish weeks), and still failing miserably at it~~ Think I'll try try in the new year at this point...
 - House hunting. Let's see how it goes.
 
 ## Projects
@@ -23,7 +23,7 @@ Inspired by [Derek Sivers](sive.rs), here's what I'm doing [now](https://nownown
 
 ## Currently
 ### Reading
-- Enshittification: Why Everything Suddenly Got Worse and What to Do About It by Cory Doctorow (again)
-- The Reverse Centuar's Guide to Life After AI by Cory Doctorow
+- The Age of Surveillance Capitalism: The Fight for a Human Future at the New Frontier of Power by Shoshana Zuboff
+- Dope by Mark Dawson
 - The American War in Afghanistan: A History by Carter Malkasian
 - Beyond the Wall: East Germany, 1949-1990 by Katja Hoyer
