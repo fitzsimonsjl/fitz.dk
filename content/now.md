@@ -23,6 +23,9 @@ Inspired by [Derek Sivers](sive.rs), here's what I'm doing [now](https://nownown
 
 ## Currently
 ### Reading
+
+- Empire of AI: Inside the Reckless Race for Total Domination by Karen Hao
+- Digital Minimalism by Cal Newport
 - The Age of Surveillance Capitalism: The Fight for a Human Future at the New Frontier of Power by Shoshana Zuboff
 - Dope by Mark Dawson
 - The American War in Afghanistan: A History by Carter Malkasian
